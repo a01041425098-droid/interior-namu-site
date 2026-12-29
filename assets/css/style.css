@@ -263,7 +263,7 @@ section[id], details[id], article[id] { scroll-margin-top: 96px; }
 .nav ul {
   display: flex;
   align-items: center;
-  gap: 30px;
+  gap: 20px;
   list-style: none;
 }
 .nav ul a {
@@ -1058,6 +1058,15 @@ h1 { margin-top: 20px; }
   .nav { gap: 18px; }
   .nav ul { gap: 16px; }
   .nav ul a { font-size: 14px; }
+}
+
+/* 메뉴가 7개(욕실·주방)로 늘어난 만큼, 헤더가 가로로 넘치지 않게 중간 폭을 촘촘히 */
+@media (min-width: 1025px) and (max-width: 1200px) {
+  .header-inner { gap: 14px; }
+  .nav { gap: 10px; }
+  .nav ul { gap: 10px; }
+  .nav ul a { font-size: 13px; }
+  .header-cta-desktop { padding: 9px 12px; font-size: 13px; }
 }
 
 @media (max-width: 1024px) {

@@ -511,6 +511,10 @@
   border-bottom: 1px solid var(--line);
   padding: clamp(30px, 4vw, 52px) 0;
 }
+.photo-band-kitchen {
+  background: var(--paper);
+  border-top: 0;
+}
 .photo-band-inner {
   display: grid;
   grid-template-columns: 1.05fr .95fr;

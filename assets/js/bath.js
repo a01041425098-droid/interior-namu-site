@@ -1,9 +1,15 @@
 /* 인테리어나무 — bath.js
-   모바일 메뉴, 욕실 용품 분류 거르기, 3종 견적 문의서(메일·복사) — 서버 없음 */
+   모바일 메뉴, 용품 분류 거르기, 3종 견적 문의서(메일·복사) — 서버 없음
+   body[data-room="kitchen"] 이면 주방 문구로 동작합니다(기본값 욕실). */
 (function () {
   'use strict';
 
   var MAIL = 'a01041425098@gmail.com';
+  var IS_KITCHEN = !!(document.body && document.body.getAttribute('data-room') === 'kitchen');
+  var ROOM_NAME = IS_KITCHEN ? '주방' : '욕실';
+  var PHOTO_GUIDE = IS_KITCHEN
+    ? '- 주방 전체 · 상판·수전 · 후드·수납장 사진을 이 메일에 첨부해 주세요.'
+    : '- 정면·측면·수전·배수구 사진을 이 메일에 첨부해 주세요.';
 
   /* ---------------- mobile nav ---------------- */
   var header = document.getElementById('siteHeader');
@@ -86,7 +92,7 @@
   function val(el) { return el ? String(el.value || '').trim() : ''; }
 
   function buildMessage() {
-    var lines = ['[인테리어나무] 욕실 3종 견적 요청'];
+    var lines = ['[인테리어나무] ' + ROOM_NAME + ' 3종 견적 요청'];
     var name = val(eName);
     var phone = val(ePhone);
     var area = val(eArea);
@@ -102,7 +108,7 @@
     if (photo) lines.push('사진 준비: ' + photo);
     lines.push('');
     lines.push('사진 촬영 안내');
-    lines.push('- 정면·측면·수전·배수구 사진을 이 메일에 첨부해 주세요.');
+    lines.push(PHOTO_GUIDE);
     lines.push('- 사진은 이 메일에 첨부가 어려우면 전화(1522-1506)로 연락 주시면 받는 방법을 안내드립니다.');
     if (msg) {
       lines.push('');
@@ -114,7 +120,7 @@
 
   function buildSubject() {
     var name = val(eName);
-    return '[인테리어나무] 욕실 3종 견적 요청' + (name ? ' - ' + name : '');
+    return '[인테리어나무] ' + ROOM_NAME + ' 3종 견적 요청' + (name ? ' - ' + name : '');
   }
 
   function buildMailto() {
