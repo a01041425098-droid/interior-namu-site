@@ -145,13 +145,22 @@
   border-radius: 8px;
 }
 .b-card[hidden] { display: none; }
-.b-art {
+.b-art { margin: 0; }
+.b-art-img {
   border-radius: 6px;
   border: 1px solid #E6DCC8;
-  background: #F4EDDF;
+  background: #FFFFFF;
   overflow: hidden;
 }
-.b-art svg { display: block; width: 100%; height: auto; }
+.b-art-img img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.b-artcap {
+  margin-top: 5px;
+  font-size: 10.5px;
+  line-height: 1.4;
+  color: #8B8475;
+  letter-spacing: -.02em;
+  word-break: keep-all;
+}
 .b-card-body { display: flex; flex-direction: column; flex: 1 1 auto; padding: 12px 2px 2px; }
 .b-card-top {
   display: flex;
