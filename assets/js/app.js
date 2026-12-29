@@ -4,7 +4,6 @@
   'use strict';
 
   var MAIL = 'a01041425098@gmail.com';
-  var SMS = '01041425098';
 
   /* ---------------- mobile nav ---------------- */
   var header = document.getElementById('siteHeader');
@@ -63,7 +62,6 @@
   var fMsg = document.getElementById('fMsg');
   var fPreview = document.getElementById('fPreview');
   var formStatus = document.getElementById('formStatus');
-  var btnSms = document.getElementById('btnSms');
   var btnCopy = document.getElementById('btnCopy');
 
   if (!form) return;
@@ -97,10 +95,6 @@
 
   function buildMailto() {
     return 'mailto:' + MAIL + '?subject=' + encodeURIComponent(buildSubject()) + '&body=' + encodeURIComponent(buildMessage());
-  }
-
-  function buildSms() {
-    return 'sms:' + SMS + '?body=' + encodeURIComponent(buildMessage());
   }
 
   function setStatus(text, isError) {
@@ -141,17 +135,6 @@
     return true;
   }
 
-  function validateForSms() {
-    var msgBad = !val(fMsg);
-    markInvalid(fMsg, msgBad);
-    if (msgBad) {
-      setStatus('문의 내용을 입력해 주세요.', true);
-      fMsg.focus();
-      return false;
-    }
-    return true;
-  }
-
   form.addEventListener('input', function (e) {
     if (e.target && e.target.id) {
       var t = e.target;
@@ -172,17 +155,6 @@
     setStatus('메일 앱을 열었습니다. 열리지 않으시면 ' + MAIL + ' 으로 보내 주시거나 [내용 복사]를 이용해 주세요.', false);
     window.location.href = href;
   });
-
-  if (btnSms) {
-    btnSms.addEventListener('click', function () {
-      updatePreview();
-      if (!validateForSms()) return;
-      var href = buildSms();
-      window.__lastInquiryHref = href;
-      setStatus('문자 앱을 열었습니다. 열리지 않으시면 ' + SMS + ' (010-4142-5098) 로 문자를 남겨 주세요.', false);
-      window.location.href = href;
-    });
-  }
 
   function legacyCopy(text) {
     var ta = document.createElement('textarea');
@@ -238,7 +210,6 @@
   window.interiorNamu = {
     buildMessage: buildMessage,
     buildMailto: buildMailto,
-    buildSms: buildSms,
     updatePreview: updatePreview
   };
 })();
