@@ -263,7 +263,7 @@ section[id], details[id], article[id] { scroll-margin-top: 96px; }
 .nav ul {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 14px;
   list-style: none;
 }
 .nav ul a {
