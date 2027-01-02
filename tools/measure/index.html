@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>방·욕실 1분 셀프 실측표 — 도배·장판·타일 면적 자동 계산 | 인테리어나무</title>
+<meta name="description" content="방과 욕실의 가로·세로·천장 높이만 재어 넣으면 바닥 평수, 벽 면적, 도배 롤 수, 장판 필요 길이, 욕실 타일 장수를 바로 계산합니다. 인쇄·메모용 체크리스트 무료. 입력한 값은 브라우저에만 저장됩니다. 상담 1522-1506.">
+<meta name="keywords" content="셀프 실측표, 방 실측, 욕실 실측, 도배 평수 계산, 벽지 롤 수 계산, 장판 평수 계산, 장판 필요 길이, 타일 장수 계산, 욕실 타일 면적, 인테리어나무, 대전 욕실 리모델링, 대전 도배, 대전 장판">
+<meta name="robots" content="index, follow">
+<meta name="author" content="인테리어나무">
+<meta name="theme-color" content="#1E3B30">
+<link rel="canonical" href="https://xn--910b45ow7af8vs8bl9w.com/tools/measure/">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../../assets/fonts/NotoSerifKR-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/NotoSansKR-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/style.css">
+<link rel="stylesheet" href="../../assets/css/bath.css">
+<link rel="stylesheet" href="../../assets/css/measure.css">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="인테리어나무">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="방·욕실 1분 셀프 실측표 | 인테리어나무">
+<meta property="og:description" content="줄자 하나로 방·욕실 치수만 재어 넣으면 바닥 평수, 도배 롤 수, 장판 길이, 욕실 타일 장수를 바로 계산합니다. 인쇄·메모용 체크리스트 무료.">
+<meta property="og:url" content="https://xn--910b45ow7af8vs8bl9w.com/tools/measure/">
+<meta property="og:image" content="https://xn--910b45ow7af8vs8bl9w.com/assets/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="방·욕실 1분 셀프 실측표 | 인테리어나무">
+<meta name="twitter:description" content="가로·세로·천장 높이만 넣으면 바닥 평수, 도배 롤 수, 장판 길이, 욕실 타일 장수를 바로 계산합니다.">
+<meta name="twitter:image" content="https://xn--910b45ow7af8vs8bl9w.com/assets/img/og-image.jpg">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "인테리어나무",
+          "item": "https://xn--910b45ow7af8vs8bl9w.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "방·욕실 1분 셀프 실측표",
+          "item": "https://xn--910b45ow7af8vs8bl9w.com/tools/measure/"
+        }
+      ]
+    },
+    {
+      "@type": "WebApplication",
+      "name": "방·욕실 1분 셀프 실측표",
+      "url": "https://xn--910b45ow7af8vs8bl9w.com/tools/measure/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Web",
+      "browserRequirements": "자바스크립트 사용",
+      "inLanguage": "ko",
+      "isAccessibleForFree": true,
+      "description": "방과 욕실의 가로·세로·천장 높이와 문·창문 크기를 넣으면 바닥 면적과 평수, 벽 면적, 도배 롤 수, 장판 필요 길이, 욕실 타일 장수를 계산하는 무료 웹 도구. 인쇄·메모용 체크리스트를 함께 제공하며 입력한 값은 브라우저에만 저장됩니다.",
+      "featureList": [
+        "바닥 면적·평수 자동 계산",
+        "문·창문을 뺀 벽 면적 계산",
+        "벽지 종류별 필요 롤 수 참고값",
+        "장판 폭별 필요 길이 계산",
+        "욕실 벽·바닥 타일 장수 계산",
+        "인쇄·메모용 실측 체크리스트"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "인테리어나무",
+        "url": "https://xn--910b45ow7af8vs8bl9w.com/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "셀프 실측은 어디부터 재야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "벽 길이는 바닥에서 좌·중앙·우 세 곳을 재어 가장 긴 값을 적습니다. 벽이 기울었거나 모서리가 반듯하지 않으면 실제 벽지·장판 양이 늘어나기 때문입니다. 천장 높이는 가장 낮은 곳(보나 몰딩 아래)을 기준으로 하고, 문과 창문은 문틀·창틀을 포함한 바깥쪽 폭과 높이로 잽니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "문·창문 면적은 어떻게 빼나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "폭 × 높이 × 개수로 계산하며, 도배와 타일 면적에서 자동으로 빠집니다. 문틀·창틀과 몰딩 주변은 자투리가 남으므로, 문과 창문이 많은 방은 계산값보다 여유 있게 잡는 편이 안전합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "도배 롤 수는 왜 실제와 다를 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "이 계산기는 실크벽지 1롤(폭 106cm × 길이 15.6m, 약 16.5㎡), 광폭 합지 1롤(폭 93cm × 길이 17.75m, 약 16.5㎡), 소폭 합지 1롤(폭 53cm × 길이 12.5m, 약 6.6㎡)을 기준으로 면적에 여유율(기본 10%)을 더해 롤 수를 올림합니다. 실제로는 천장 높이에 맞춰 자르는 길이, 무늬 반복에 따라 버리는 부분, 벽 모서리 재단에 따라 한 롤이 더 필요할 수 있습니다. 무늬가 있는 벽지는 여유율을 15~20%로 올려 보세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "장판 길이와 타일 장수는 어떻게 계산하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "장판은 폭(1.8m·2.0m·2.4m)을 정해 방을 줄 단위로 나누고 재단 여유 10cm와 로스 10%를 더해 가장 짧게 나오는 방향을 고릅니다. 타일은 시공 면적 ÷ 타일 한 장 면적(300×600mm는 0.18㎡, 300×300mm는 0.09㎡, 600×600mm는 0.36㎡)에 10%를 더해 올림합니다. 줄눈·파손·재단 방식에 따라 달라지니 참고값으로 봐 주세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "입력한 값은 어디로 보내지나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "입력한 치수와 체크리스트는 서버로 보내지 않고 이 브라우저(기기)에만 저장됩니다. 다른 기기나 다른 브라우저에서는 보이지 않으며, [체크 초기화]나 [예시 값으로 되돌리기]로 지울 수 있습니다. 상담을 원하실 때만 [실측 결과 복사]로 내용을 복사해 전화(1522-1506)나 이메일(a01041425098@gmail.com)로 보내 주시면 됩니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">본문으로 바로가기</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a class="brand" href="../../" aria-label="인테리어나무 처음으로">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="40" height="40" role="img" focusable="false">
+          <rect width="64" height="64" rx="16" fill="#1E3B30"/>
+          <path d="M12 33.5 L32 15.5 L52 33.5" fill="none" stroke="#F4ECDD" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M32 24.5 L38.6 34.2 H25.4 Z" fill="#D9B48B"/>
+          <path d="M32 31.2 L41.4 44.4 H22.6 Z" fill="#D9B48B"/>
+          <rect x="30.1" y="44" width="3.8" height="6.5" rx="1.2" fill="#D9B48B"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>인테리어나무</strong>
+        <small>대전 · 충청 실내건축</small>
+      </span>
+    </a>
+
+    <nav class="nav" id="primaryNav" aria-label="주요 메뉴">
+      <ul>
+        <li><a href="../../#services">시공·보수 안내</a></li>
+        <li><a href="../../bath/">욕실 용품</a></li>
+        <li><a href="../../kitchen/">주방 용품</a></li>
+        <li><a href="../../entry/">현관·중문 용품</a></li>
+        <li><a href="../../wallfloor/">도배·장판·마루</a></li>
+        <li><a href="../../bath-estimate/">욕실 3종 견적</a></li>
+        <li><a href="../../kitchen-estimate/">주방 3종 견적</a></li>
+        <li><a href="../../#guide">인테리어 가이드</a></li>
+        <li><a href="../../#contact">상담 문의</a></li>
+      </ul>
+      <a class="btn btn-primary btn-header" href="tel:15221506">전화 상담 <span aria-hidden="true">·</span> 1522-1506</a>
+    </nav>
+
+    <a class="btn btn-primary btn-header header-cta-desktop" href="tel:15221506">전화 상담 <span aria-hidden="true">·</span> 1522-1506</a>
+
+    <button class="nav-toggle" id="navToggle" type="button" aria-controls="primaryNav" aria-expanded="false">
+      <span class="sr-only">메뉴 열기</span>
+      <span class="nav-toggle-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <div class="container">
+    <nav class="b-crumb" aria-label="지금 위치">
+      <ol>
+        <li><a href="../../">인테리어나무</a></li>
+        <li aria-current="page">방·욕실 1분 셀프 실측표</li>
+      </ol>
+    </nav>
+  </div>
+
+  <section class="b-pagehead" aria-labelledby="page-title">
+    <div class="container">
+      <p class="b-kicker">무료 도구 · 방·욕실 셀프 실측</p>
+      <h1 id="page-title">방·욕실 1분 셀프 실측표</h1>
+      <p class="b-lead">줄자 하나로 방과 욕실의 가로·세로·천장 높이, 문·창문 크기만 재어 넣으면 바닥 평수, 벽 면적, 도배 롤 수, 장판 필요 길이, 욕실 타일 장수를 바로 계산해 드립니다. 아래 인쇄·메모용 체크리스트로 빠진 항목 없이 재어 보세요.</p>
+      <p class="b-note"><strong>무료로 열어 둔 부분</strong> — 실측 항목과 면적·수량 계산은 누구나 그대로 쓰실 수 있습니다. 정확한 시공 견적·현장 실측·자재 조합은 상담 문의로 이어 드립니다. 입력한 값은 서버로 보내지 않고 이 브라우저에만 저장됩니다.</p>
+    </div>
+  </section>
+
+  <section class="ms-tool" id="measure" aria-labelledby="calc-title">
+    <div class="container">
+      <p class="print-only ms-print-head">인테리어나무 · 방·욕실 1분 셀프 실측표 · 1522-1506 · a01041425098@gmail.com · 인테리어나무.com/tools/measure/</p>
+
+      <div class="b-sechead">
+        <p class="b-kicker">1단계 — 재기 · 2단계 — 자동 계산</p>
+        <h2 id="calc-title">치수만 넣으면 면적과 수량이 바로 나옵니다</h2>
+        <p>예시 값이 채워져 있으니 직접 잰 숫자로 바꿔 보세요. 가로·세로·천장 높이만 넣어도 계산이 됩니다. 문·창문 크기를 넣으면 안 바르는 면적을 빼고 계산합니다.</p>
+      </div>
+
+      <noscript>
+        <p class="b-note"><strong>안내</strong> — 계산기와 체크리스트 저장은 브라우저의 자바스크립트를 켜야 동작합니다. 아래 표와 체크리스트는 종이에 그대로 인쇄해 손으로 적어도 됩니다.</p>
+      </noscript>
+
+      <div class="ms-grid">
+        <form class="ms-inputs" id="msForm" novalidate autocomplete="off" aria-label="실측 치수 입력">
+          <fieldset class="ms-card">
+            <legend><span class="ms-step">01</span> 공간 크기 <em>필수</em></legend>
+            <p class="ms-hint">줄자로 잰 값을 미터(m) 단위로 넣으세요. 예: 3.3 · 바닥에서 좌·중앙·우 세 곳을 재어 가장 긴 값으로 적으면 좋습니다.</p>
+            <div class="ms-fields">
+              <label for="mW">가로 <span class="ms-unit">m</span>
+                <input type="number" id="mW" name="mW" inputmode="decimal" min="0.1" max="100" step="0.01" value="3.3">
+              </label>
+              <label for="mL">세로 <span class="ms-unit">m</span>
+                <input type="number" id="mL" name="mL" inputmode="decimal" min="0.1" max="100" step="0.01" value="3.6">
+              </label>
+              <label for="mH">천장 높이 <span class="ms-unit">m</span>
+                <input type="number" id="mH" name="mH" inputmode="decimal" min="0.1" max="20" step="0.01" value="2.4">
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="ms-card">
+            <legend><span class="ms-step">02</span> 문·창문</legend>
+            <p class="ms-hint">문틀·창틀을 포함한 바깥쪽 폭과 높이를 넣으세요. 없으면 개수를 0으로 두면 됩니다.</p>
+            <p class="ms-subhead">문</p>
+            <div class="ms-fields">
+              <label for="dW">폭 <span class="ms-unit">m</span>
+                <input type="number" id="dW" name="dW" inputmode="decimal" min="0" max="20" step="0.01" value="0.9">
+              </label>
+              <label for="dH">높이 <span class="ms-unit">m</span>
+                <input type="number" id="dH" name="dH" inputmode="decimal" min="0" max="10" step="0.01" value="2.1">
+              </label>
+              <label for="dN">개수 <span class="ms-unit">개</span>
+                <input type="number" id="dN" name="dN" inputmode="numeric" min="0" max="10" step="1" value="1">
+              </label>
+            </div>
+            <p class="ms-subhead">창문</p>
+            <div class="ms-fields">
+              <label for="wW">폭 <span class="ms-unit">m</span>
+                <input type="number" id="wW" name="wW" inputmode="decimal" min="0" max="20" step="0.01" value="1.2">
+              </label>
+              <label for="wH">높이 <span class="ms-unit">m</span>
+                <input type="number" id="wH" name="wH" inputmode="decimal" min="0" max="10" step="0.01" value="1.2">
+              </label>
+              <label for="wN">개수 <span class="ms-unit">개</span>
+                <input type="number" id="wN" name="wN" inputmode="numeric" min="0" max="10" step="1" value="1">
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="ms-card">
+            <legend><span class="ms-step">03</span> 계산 기준</legend>
+            <p class="ms-hint">자재 규격은 국내에 흔한 기준값입니다. 실제로 주문할 제품의 규격이 다르면 상담에서 확인해 드립니다. (1롤 면적: 실크·광폭 합지 약 16.5㎡, 소폭 합지 약 6.6㎡)</p>
+            <p class="ms-subhead">도배</p>
+            <div class="ms-fields ms-wide">
+              <label for="wpType">벽지 종류
+                <select id="wpType" name="wpType">
+                  <option value="silk" selected>실크 벽지 (106×15.6m)</option>
+                  <option value="wide">광폭 합지 (93×17.75m)</option>
+                  <option value="narrow">소폭 합지 (53×12.5m)</option>
+                </select>
+              </label>
+              <label for="wpLoss">여유율 (로스)
+                <select id="wpLoss" name="wpLoss">
+                  <option value="0.10" selected>10% — 무지 벽지</option>
+                  <option value="0.15">15% — 무늬·패턴 벽지</option>
+                  <option value="0.20">20% — 큰 무늬 벽지</option>
+                </select>
+              </label>
+            </div>
+            <label class="ms-check-line" for="wpCeil">
+              <input type="checkbox" id="wpCeil" name="wpCeil">
+              <span>천장까지 도배 면적에 포함 (보통 천장지는 따로 셉니다)</span>
+            </label>
+            <p class="ms-subhead">장판 · 타일</p>
+            <div class="ms-fields ms-wide">
+              <label for="flWidth">장판 롤 폭
+                <select id="flWidth" name="flWidth">
+                  <option value="1.8" selected>1.8m (가장 흔함)</option>
+                  <option value="2.0">2.0m</option>
+                  <option value="2.4">2.4m (이음 적음)</option>
+                </select>
+              </label>
+              <label for="tH">타일 시공 높이 <span class="ms-unit">m</span>
+                <input type="number" id="tH" name="tH" inputmode="decimal" min="0" max="20" step="0.05" value="2.4">
+              </label>
+              <label for="tWall">벽 타일 규격
+                <select id="tWall" name="tWall">
+                  <option value="300x600" selected>300×600 (0.18㎡)</option>
+                  <option value="300x300">300×300 (0.09㎡)</option>
+                  <option value="600x600">600×600 (0.36㎡)</option>
+                  <option value="400x800">400×800 (0.32㎡)</option>
+                  <option value="600x1200">600×1200 (0.72㎡)</option>
+                </select>
+              </label>
+              <label for="tFloor">바닥 타일 규격
+                <select id="tFloor" name="tFloor">
+                  <option value="300x300" selected>300×300 (0.09㎡)</option>
+                  <option value="300x600">300×600 (0.18㎡)</option>
+                  <option value="600x600">600×600 (0.36㎡)</option>
+                  <option value="400x800">400×800 (0.32㎡)</option>
+                  <option value="600x1200">600×1200 (0.72㎡)</option>
+                </select>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="ms-input-actions no-print">
+            <button type="button" class="btn btn-text ms-btn-sm" id="msReset">예시 값으로 되돌리기</button>
+            <p>입력한 치수는 이 브라우저에만 저장됩니다.</p>
+          </div>
+        </form>
+
+        <aside class="ms-result" aria-labelledby="res-title">
+          <div class="ms-result-head">
+            <h2 id="res-title">실측 결과</h2>
+            <p class="ms-result-sub">값을 바꾸면 바로 다시 계산됩니다</p>
+          </div>
+
+          <p class="ms-invalid" id="msInvalid" hidden>가로·세로·천장 높이를 0보다 크게 숫자로 넣어 주세요.</p>
+
+          <dl class="ms-big">
+            <div>
+              <dt>바닥 면적</dt>
+              <dd><strong id="rArea">—</strong> ㎡<br><span id="rAreaPyeong">—</span></dd>
+            </div>
+            <div>
+              <dt>벽 면적 <small>문·창 제외</small></dt>
+              <dd><strong id="rWall">—</strong> ㎡</dd>
+            </div>
+          </dl>
+
+          <dl class="ms-list">
+            <div><dt>방 둘레</dt><dd id="rPerim">—</dd></div>
+            <div><dt>천장 면적</dt><dd id="rCeil">—</dd></div>
+            <div><dt>걸레받이·몰딩 참고 길이 <small>(둘레 − 문 폭)</small></dt><dd id="rBase">—</dd></div>
+          </dl>
+
+          <div class="ms-block">
+            <h3>도배 참고 <span>벽 기준 · 위에서 천장 포함 여부를 고릅니다</span></h3>
+            <p class="ms-bigline">도배 면적 <strong id="rWpArea">—</strong></p>
+            <p class="ms-bigline"><strong id="rWpRolls" class="ms-em">—</strong></p>
+            <p class="ms-calc-note" id="rWpRollsSub"></p>
+          </div>
+
+          <div class="ms-block">
+            <h3>장판 참고</h3>
+            <p class="ms-bigline"><strong id="rFloorLen" class="ms-em">—</strong></p>
+            <p class="ms-calc-note" id="rFloorSub"></p>
+            <p class="ms-warn" id="rFloorWarn" hidden></p>
+          </div>
+
+          <div class="ms-block">
+            <h3>욕실 타일 참고</h3>
+            <p class="ms-bigline">벽 타일 <strong id="rTileWallArea">—</strong> · 약 <strong id="rTileWallCount">—</strong></p>
+            <p class="ms-bigline">바닥 타일 <strong id="rTileFloorArea">—</strong> · 약 <strong id="rTileFloorCount">—</strong></p>
+            <p class="ms-calc-note" id="rTileNote"></p>
+          </div>
+
+          <p class="ms-calc-note ms-calc-all">계산 기준: 1평 = 3.305785㎡ · 공제는 문·창문 면적 단순 합산 · 타일 여유 10% · 자재 규격은 국내에 흔한 기준값입니다. 실제 소요량은 천장 높이·무늬·재단 방식에 따라 달라지니 참고값으로만 봐 주세요.</p>
+
+          <div class="ms-actions no-print">
+            <button type="button" class="btn btn-primary" id="msCopy">실측 결과 복사</button>
+            <button type="button" class="btn btn-outline" id="msPrint">인쇄 / PDF로 저장</button>
+          </div>
+          <p class="ms-status" id="msStatus" role="status" aria-live="polite"></p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="ms-check" id="checklist" aria-labelledby="check-title">
+    <div class="container">
+      <div class="b-sechead">
+        <p class="b-kicker">인쇄 · 메모용 체크리스트</p>
+        <h2 id="check-title">줄자 들고 하나씩 체크해 보세요</h2>
+        <p>방·욕실을 재면서 빠지기 쉬운 항목을 모았습니다. 체크한 내용은 이 브라우저에만 저장되고, [인쇄 / PDF로 저장]을 누르면 체크리스트와 메모가 종이에 그대로 나옵니다.</p>
+      </div>
+
+      <div class="ms-checkbar no-print">
+        <div class="ms-progress" role="progressbar" aria-label="체크리스트 진행" aria-valuemin="0" aria-valuemax="29" aria-valuenow="0" id="msProgress"><span id="msProgressBar"></span></div>
+        <p class="ms-progress-text"><strong id="msDone">0</strong> / <span id="msTotal">29</span> 항목 확인</p>
+        <div class="ms-checkbar-btns">
+          <button type="button" class="btn btn-outline ms-btn-sm" id="msCheckPrint">인쇄 / PDF로 저장</button>
+          <button type="button" class="btn btn-text ms-btn-sm" id="msClear">체크 초기화</button>
+        </div>
+        <p class="ms-check-note" id="msCheckNote">체크한 내용과 메모는 이 브라우저에만 저장되며 서버로 보내지 않습니다.</p>
+      </div>
+
+      <div class="ms-groups">
+        <div class="ms-group">
+          <h3>준비물</h3>
+          <ul class="ms-checklist" data-group="ready">
+            <li><label><input type="checkbox" data-check="ready-1"><span>줄자 (3m 이상, 벽 길이를 재려면 5m 줄자가 편합니다)</span></label></li>
+            <li><label><input type="checkbox" data-check="ready-2"><span>메모지와 펜 (또는 휴대폰 메모)</span></label></li>
+            <li><label><input type="checkbox" data-check="ready-3"><span>휴대폰 카메라 — 정면·측면·문제 부위 촬영</span></label></li>
+            <li><label><input type="checkbox" data-check="ready-4"><span>문·창문·배수구 위치를 표시할 테이프나 포스트잇 (선택)</span></label></li>
+          </ul>
+        </div>
+
+        <div class="ms-group">
+          <h3>방 실측 (도배·장판)</h3>
+          <ul class="ms-checklist" data-group="room">
+            <li><label><input type="checkbox" data-check="room-1"><span>가로 벽 길이 — 바닥에서 좌·중앙·우 세 곳을 재어 가장 긴 값</span></label></li>
+            <li><label><input type="checkbox" data-check="room-2"><span>세로 벽 길이 — 바닥에서 좌·중앙·우 세 곳을 재어 가장 긴 값</span></label></li>
+            <li><label><input type="checkbox" data-check="room-3"><span>천장 높이 — 가장 낮은 곳(보·몰딩 아래) 기준</span></label></li>
+            <li><label><input type="checkbox" data-check="room-4"><span>문 폭·높이(문틀 포함)와 개수</span></label></li>
+            <li><label><input type="checkbox" data-check="room-5"><span>창문 폭·높이(창틀 포함)와 개수</span></label></li>
+            <li><label><input type="checkbox" data-check="room-6"><span>벽지 종류와 들뜸·곰팡이·오염 상태</span></label></li>
+            <li><label><input type="checkbox" data-check="room-7"><span>바닥 장판·마루 종류와 들뜸·긁힘 상태</span></label></li>
+            <li><label><input type="checkbox" data-check="room-8"><span>걸레받이·천장 몰딩 유무와 높이</span></label></li>
+            <li><label><input type="checkbox" data-check="room-9"><span>콘센트·스위치 위치와 개수</span></label></li>
+            <li><label><input type="checkbox" data-check="room-10"><span>붙박이장·가구를 옮길 수 있는지, 문 앞 통로 폭</span></label></li>
+          </ul>
+        </div>
+
+        <div class="ms-group">
+          <h3>욕실 실측 (타일·방수)</h3>
+          <ul class="ms-checklist" data-group="bath">
+            <li><label><input type="checkbox" data-check="bath-1"><span>바닥 가로·세로 길이</span></label></li>
+            <li><label><input type="checkbox" data-check="bath-2"><span>벽 높이(천장까지) — 네 벽 중 가장 높은 곳</span></label></li>
+            <li><label><input type="checkbox" data-check="bath-3"><span>문 폭·높이(문틀 포함)</span></label></li>
+            <li><label><input type="checkbox" data-check="bath-4"><span>창문 유무와 폭·높이</span></label></li>
+            <li><label><input type="checkbox" data-check="bath-5"><span>배수구 위치와 크기</span></label></li>
+            <li><label><input type="checkbox" data-check="bath-6"><span>수전·샤워기 위치, 욕조 유무</span></label></li>
+            <li><label><input type="checkbox" data-check="bath-7"><span>환풍기 위치와 작동 여부</span></label></li>
+            <li><label><input type="checkbox" data-check="bath-8"><span>타일 들뜸·줄눈 오염·실리콘 곰팡이</span></label></li>
+            <li><label><input type="checkbox" data-check="bath-9"><span>누수·결로 흔적 (아래층 천장 포함)</span></label></li>
+            <li><label><input type="checkbox" data-check="bath-10"><span>공사 범위 — 부분 보수 / 전체 교체</span></label></li>
+          </ul>
+        </div>
+
+        <div class="ms-group">
+          <h3>상담 전 정리</h3>
+          <ul class="ms-checklist" data-group="talk">
+            <li><label><input type="checkbox" data-check="talk-1"><span>원하는 공사 시기</span></label></li>
+            <li><label><input type="checkbox" data-check="talk-2"><span>원하는 분위기·자재 취향 (참고 사진)</span></label></li>
+            <li><label><input type="checkbox" data-check="talk-3"><span>꼭 바꾸고 싶은 것과 그대로 두고 싶은 것</span></label></li>
+            <li><label><input type="checkbox" data-check="talk-4"><span>예산 범위 (말씀하실 수 있는 만큼)</span></label></li>
+            <li><label><input type="checkbox" data-check="talk-5"><span>거주 중 공사 가능 여부와 출입 동선</span></label></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ms-memo">
+        <label for="msMemo"><strong>메모</strong> — 재면서 느낀 점, 원하는 자재, 원하는 시기를 자유롭게 적어 두세요.</label>
+        <textarea id="msMemo" rows="4" placeholder="예: 안방 벽지 곰팡이 부분 있음 / 장판은 밝은 색 원함 / 3월 초 입주 전 시공 희망"></textarea>
+      </div>
+    </div>
+  </section>
+
+  <section class="ms-cta no-print" aria-labelledby="cta-title">
+    <div class="container">
+      <div class="b-cta-band">
+        <div>
+          <p class="b-kicker">여기까지는 무료로 열어 두었습니다</p>
+          <h2 id="cta-title">실측값이 나왔다면, 정확한 시공 견적은 상담으로 이어 드립니다.</h2>
+          <p>현장 실측, 자재 조합, 포함·불포함 내역을 나눈 견적은 사진과 실측값을 확인한 뒤 안내드립니다. 사진만 찍어 보내 주시면 기본·감성·시그니처 3종 견적서를 한 번에 보내드립니다.</p>
+        </div>
+        <div class="b-band-actions">
+          <a class="btn btn-primary" href="../../#contact">상담 문의</a>
+          <a class="btn btn-outline" href="tel:15221506">전화 상담 · 1522-1506</a>
+          <a class="btn btn-text" href="../../bath-estimate/">욕실 3종 견적 안내 →</a>
+          <a class="btn btn-text" href="../../kitchen-estimate/">주방 3종 견적 안내 →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="b-faq ms-faq no-print" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="b-sechead">
+        <p class="b-kicker">자주 묻는 질문</p>
+        <h2 id="faq-title">셀프 실측, 이렇게 계산했습니다</h2>
+      </div>
+      <details open>
+        <summary>셀프 실측은 어디부터 재야 하나요?</summary>
+        <div class="b-answer">벽 길이는 바닥에서 좌·중앙·우 세 곳을 재어 가장 긴 값을 적습니다. 벽이 기울었거나 모서리가 반듯하지 않으면 실제 벽지·장판 양이 늘어나기 때문입니다. 천장 높이는 가장 낮은 곳(보나 몰딩 아래)을 기준으로 하고, 문과 창문은 문틀·창틀을 포함한 바깥쪽 폭과 높이로 잽니다.</div>
+      </details>
+      <details>
+        <summary>문·창문 면적은 어떻게 빼나요?</summary>
+        <div class="b-answer">폭 × 높이 × 개수로 계산하며, 도배와 타일 면적에서 자동으로 빠집니다. 문틀·창틀과 몰딩 주변은 자투리가 남으므로, 문과 창문이 많은 방은 계산값보다 여유 있게 잡는 편이 안전합니다.</div>
+      </details>
+      <details>
+        <summary>도배 롤 수는 왜 실제와 다를 수 있나요?</summary>
+        <div class="b-answer">이 계산기는 실크벽지 1롤(폭 106cm × 길이 15.6m, 약 16.5㎡), 광폭 합지 1롤(폭 93cm × 길이 17.75m, 약 16.5㎡), 소폭 합지 1롤(폭 53cm × 길이 12.5m, 약 6.6㎡)을 기준으로 면적에 여유율(기본 10%)을 더해 롤 수를 올림합니다. 실제로는 천장 높이에 맞춰 자르는 길이, 무늬 반복에 따라 버리는 부분, 벽 모서리 재단에 따라 한 롤이 더 필요할 수 있습니다. 무늬가 있는 벽지는 여유율을 15~20%로 올려 보세요.</div>
+      </details>
+      <details>
+        <summary>장판 길이와 타일 장수는 어떻게 계산하나요?</summary>
+        <div class="b-answer">장판은 폭(1.8m·2.0m·2.4m)을 정해 방을 줄 단위로 나누고 재단 여유 10cm와 로스 10%를 더해 가장 짧게 나오는 방향을 고릅니다. 타일은 시공 면적 ÷ 타일 한 장 면적(300×600mm는 0.18㎡, 300×300mm는 0.09㎡, 600×600mm는 0.36㎡)에 10%를 더해 올림합니다. 줄눈·파손·재단 방식에 따라 달라지니 참고값으로 봐 주세요.</div>
+      </details>
+      <details>
+        <summary>입력한 값은 어디로 보내지나요?</summary>
+        <div class="b-answer">입력한 치수와 체크리스트는 서버로 보내지 않고 이 브라우저(기기)에만 저장됩니다. 다른 기기나 다른 브라우저에서는 보이지 않으며, [체크 초기화]나 [예시 값으로 되돌리기]로 지울 수 있습니다. 상담을 원하실 때만 [실측 결과 복사]로 내용을 복사해 전화(1522-1506)나 이메일(a01041425098@gmail.com)로 보내 주시면 됩니다.</div>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand brand-light" href="../../" aria-label="인테리어나무 위로">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="40" height="40" role="img" focusable="false">
+            <rect width="64" height="64" rx="16" fill="#F4ECDD"/>
+            <path d="M12 33.5 L32 15.5 L52 33.5" fill="none" stroke="#1E3B30" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M32 24.5 L38.6 34.2 H25.4 Z" fill="#946338"/>
+            <path d="M32 31.2 L41.4 44.4 H22.6 Z" fill="#946338"/>
+            <rect x="30.1" y="44" width="3.8" height="6.5" rx="1.2" fill="#946338"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>인테리어나무</strong>
+          <small>대전 · 충청 실내건축 · 전국 부분 보수</small>
+        </span>
+      </a>
+      <p>대전·충청 공간·병원·상가 인테리어 시공 상담과 욕실·주방·현관·중문·도배·장판·마루 부분 보수 용품, 전국 부분 보수 키트 문의를 안내합니다.</p>
+    </div>
+
+    <nav class="footer-nav" aria-label="바닥글 메뉴">
+      <h2>둘러보기</h2>
+      <ul>
+        <li><a href="../../#services">시공·보수 안내</a></li>
+        <li><a href="../../bath/">욕실 용품</a></li>
+        <li><a href="../../kitchen/">주방 용품</a></li>
+        <li><a href="../../entry/">현관·중문 용품</a></li>
+        <li><a href="../../wallfloor/">도배·장판·마루</a></li>
+        <li><a href="../../bath-estimate/">욕실 3종 견적</a></li>
+        <li><a href="../../kitchen-estimate/">주방 3종 견적</a></li>
+        <li><a href="../../#guide">인테리어 가이드</a></li>
+        <li><a href="./" aria-current="page">방·욕실 1분 실측표</a></li>
+        <li><a href="../../#contact">상담 문의</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer-contact">
+      <h2>연락처</h2>
+      <ul>
+        <li><a href="tel:15221506">1522-1506</a></li>
+        <li><a href="mailto:a01041425098@gmail.com">a01041425098@gmail.com</a></li>
+        <li>대전광역시 대덕구 벚꽃길 116-1</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p class="disclaimer">실측 계산 결과는 참고값이며 실제 소요량과 시공 견적은 현장 실측과 자재 규격에 따라 달라집니다. 입력한 값과 체크리스트는 서버에 저장되지 않습니다. 온라인 문의서는 서버에 저장되지 않습니다.</p>
+    <p class="copyright">© 2026 인테리어나무 · 운영 ㈜세보에너지</p>
+  </div>
+</footer>
+
+<div class="mobile-bar" aria-label="빠른 상담">
+  <a class="bar-btn" href="tel:15221506">전화 상담</a>
+  <a class="bar-btn bar-btn-primary" href="../../#contact">상담 문의</a>
+</div>
+
+<script src="../../assets/js/measure.js" defer></script>
+</body>
+</html>
